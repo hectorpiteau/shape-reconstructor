@@ -1,6 +1,8 @@
 # 3D Reconstruction and Experimentation Software
 
 ![Application screenshot](screen1.png)
+<img width="1059" height="671" alt="image" src="https://github.com/user-attachments/assets/60f6ab23-9b71-4b78-986e-1baa2a377d3d" />
+
 
 This Real Time 3D Reconstruction Software (RT3DRS), is a C++/CUDA research project for interacting with 3D scenes, handling dataset loading, volumetric rendering, and related 3D (maybe 4D one day)reconstruction experiments. The repository combines an OpenGL viewer, Dear ImGui tools, CUDA kernels, NeRF-style dataset loading, and a collection of Python utilities used for preprocessing and experimentation.
 
