@@ -1,6 +1,5 @@
 # 3D Reconstruction and Experimentation Software
 
-![Application screenshot](screen1.png)
 <img width="1059" height="671" alt="image" src="https://github.com/user-attachments/assets/60f6ab23-9b71-4b78-986e-1baa2a377d3d" />
 
 
